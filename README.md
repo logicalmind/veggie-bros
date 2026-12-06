@@ -51,3 +51,7 @@ The older headless suite `tools/verify.mjs` (54 checks, one per historical defec
 ## Structure
 
 See [architecture.md](architecture.md) for the module map and design, and its **Deviations** section for the places where the shipped game deliberately differs from the original design. Caveat: the file map is current, but the deep sections' `file:line` citations still date from the pre-HD era — locate code by expression, not by number. `REALISTIC_STATE.md` is the running log of the HD branch.
+
+## License
+
+Dual-licensed (see [LICENSE](LICENSE)): the **code** is MIT; the **creative content** the code defines and renders (characters, art, music, levels, names, text) is [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Everything is original work — the repo has zero third-party dependencies and uses no external assets.
